@@ -1,6 +1,8 @@
-![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)
-![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/huttey/best-spot-the-difference-game-20261215-0400/rank.svg)
-![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/huttey/best-spot-the-difference-game-20261215-0400/reward.svg)
+[![make.fun · best-spot-the-difference-game-20261215-0400](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/huttey/best-spot-the-difference-game-20261215-0400/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/huttey/best-spot-the-difference-game-20261215-0400/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+
+Bounty: https://make.fun/bounty/best-spot-the-difference-game-20261215-0400
 
 # Twin Harbours — Spot the Difference
 
