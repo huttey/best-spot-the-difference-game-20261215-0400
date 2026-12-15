@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Harbours — Spot the Difference</title>
+<meta name="description" content="12 harbour scenes, 132 differences, 4 modes. Click either twin picture to mark every change.">
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1122; min-height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; }
+  #stage { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; cursor: crosshair; touch-action: manipulation; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="Twin Harbours spot the difference game"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
